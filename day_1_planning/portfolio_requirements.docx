@@ -1,0 +1,218 @@
+SOFTWARE PROJECT REQUIREMENTS DOCUMENT
+Professional Developer Portfolio Website and PDF
+
+Project Owner:Bradley Minyata
+
+Project Type:Personal Developer Portfolio
+
+Project Duration:10 Development Days
+
+Primary Purpose:Industrial Attachment and Internship Applications
+
+
+
+1. Project Overview
+
+The project involves designing and developing a professional personal portfolio website and a complementary downloadable PDF portfolio.
+
+The portfolio will present the developer's academic background, technical competencies, professional interests, software development projects and contact information.
+
+It will serve as a professional representation of the developer when applying for industrial attachment opportunities, internships and other technology-related opportunities.
+
+2. Project Objectives
+
+The primary objectives are:
+
+1. Establish a professional online presence.
+2. Showcase practical software development projects.
+3. Demonstrate technical skills and development experience.
+4. Present academic qualifications and professional interests.
+5. Provide employers with access to project documentation and source code.
+6. Create a shareable portfolio for LinkedIn and internship applications.
+7. Produce a professional PDF portfolio for downloadable applications.
+
+3. Target Audience
+
+The intended audience includes:
+
+- Internship supervisors.
+- Recruitment officers.
+- Software development companies.
+- IT managers.
+- Technology startups.
+- ICT departments.
+- Potential employers.
+- Professional technology networks.
+
+4. Functional Requirements
+
+The portfolio website shall provide the following functionality:
+
+FR-01: Homepage
+
+The system shall display the developer's name, professional title, introduction and navigation links.
+
+FR-02: About Section
+
+The system shall provide information about the developer's academic background, interests and career objectives.
+
+FR-03: Technical Skills Section
+
+The system shall display programming languages, frameworks, databases, tools and other relevant technologies.
+
+FR-04: Project Showcase
+
+The system shall display the developer's featured projects with descriptions, technologies, features and relevant project links.
+
+FR-05: Education Section
+
+The system shall present academic information and relevant educational qualifications.
+
+FR-06: Certifications Section
+
+The system shall display relevant certifications and professional training where available.
+
+FR-07: Contact Section
+
+The system shall provide professional contact information and links to external professional profiles.
+
+FR-08: CV Download
+
+The system shall provide access to a downloadable Curriculum Vitae.
+
+FR-09: PDF Portfolio
+
+The project shall include a downloadable PDF version of the professional portfolio.
+
+FR-10: External Links
+
+The website shall provide functional links to GitHub, LinkedIn and other relevant resources.
+
+5. Non-Functional Requirements
+
+NFR-01: Responsiveness
+
+The website shall adapt to desktop, tablet and mobile screen sizes.
+
+NFR-02: Usability
+
+The website shall provide intuitive navigation and a clear user interface.
+
+NFR-03: Performance
+
+The website shall load efficiently and avoid unnecessary heavy assets.
+
+NFR-04: Accessibility
+
+The website shall use readable typography, appropriate colour contrast and accessible navigation.
+
+NFR-05: Maintainability
+
+The source code shall be organized into understandable HTML, CSS and JavaScript files.
+
+NFR-06: Compatibility
+
+The website shall be tested on commonly used modern web browsers.
+
+NFR-07: Security and Privacy
+
+The portfolio shall avoid exposing unnecessary personal information or sensitive credentials.
+
+6. Featured Projects
+
+The portfolio shall showcase the following projects:
+
+Project 1: SalamaSphere
+
+A decentralised, offline-first incident logging and evidence management solution involving a mobile application and an IoT wearable device.
+
+Key technologies include Flutter, Python, Django, ESP32, C/C++, Bluetooth Low Energy and digital audio recording.
+
+Project 2: Rongo Homes
+
+A student accommodation platform designed to connect Rongo University students with accommodation providers.
+
+Key technologies include Python, Django, MongoDB and MongoEngine.
+
+Project descriptions shall distinguish between implemented, tested and planned functionality.
+
+7. Technology Stack
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript
+
+Development Environment:
+- Visual Studio Code
+
+Version Control:
+- Git
+- GitHub
+
+Deployment:
+- GitHub Pages or another suitable static website hosting service.
+
+Documentation:
+- Microsoft Word
+- PDF
+
+8. Design Requirements
+
+The selected visual direction is Modern Dark.
+
+The design shall incorporate:
+
+- Dark navy or charcoal backgrounds.
+- White and light-grey text.
+- Blue and subtle purple accents.
+- Clean typography.
+- Professional project cards.
+- Responsive layouts.
+- Consistent spacing.
+- Subtle animations.
+- Clear navigation.
+
+9. Project Deliverables
+
+At project completion, the following shall be available:
+
+1. Responsive personal portfolio website.
+2. Publicly accessible website URL.
+3. GitHub source code repository.
+4. Professional PDF portfolio.
+5. Updated professional CV.
+6. Project documentation and screenshots.
+7. LinkedIn-ready portfolio link.
+
+# 10. Project Development Timeline
+
+| Day | Main Activity |
+|---|---|
+| 1 | Personal branding and requirements |
+| 2 | Project documentation and evidence |
+| 3 | Development environment and GitHub |
+| 4 | UI/UX design |
+| 5 | Homepage and About Me |
+| 6 | Skills and education |
+| 7 | Featured projects |
+| 8 | Contact and responsiveness |
+| 9 | Testing and deployment |
+| 10 | PDF portfolio and LinkedIn integration |
+
+11. Project Success Criteria
+
+The project shall be considered successful when:
+
+- The website is publicly accessible.
+- All major sections are complete.
+- Both featured projects are accurately documented.
+- The website is responsive.
+- Navigation and external links work correctly.
+- The GitHub repository contains organized source code.
+- The PDF portfolio is professionally formatted.
+- The portfolio is suitable for internship and industrial attachment applications.
+
+12. Project Conclusion
+
+This project aims to establish a professional digital presence that demonstrates the developer's academic foundation, practical development experience, technical competencies and readiness to participate in professional software development and ICT environments.
