@@ -1,4 +1,3 @@
-
 # Python cache files
 __pycache__/
 *.py[cod]
@@ -9,14 +8,32 @@ __pycache__/
 venv/
 env/
 
-# IDE settings
+# IDE settings (keep shared workspace settings out of the repo)
 .vscode/
 
 # Operating system files
 .DS_Store
 Thumbs.db
+Desktop.ini
 
 # Test and coverage files
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Node / frontend tooling (if introduced later)
+node_modules/
+dist/
+.cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
