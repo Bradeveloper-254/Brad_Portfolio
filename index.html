@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Bradley Minyata — Computer Science student and full-stack developer building web, mobile and IoT solutions.">
   <meta name="theme-color" content="#101827">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2369E3C0'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' fill='%23101827' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
   <title>Bradley Minyata | Developer Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/script.js" defer></script>
@@ -17,10 +18,10 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home" aria-label="Bradley Minyata home"><span class="brand-mark">B</span><span>Bradley<span class="accent">.</span></span></a>
+      <a class="brand" href="#home" aria-label="Bradley Minyata home"><span class="brand-mark">B</span><span>BRAD<span class="accent">.</span></span></a>
       <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
       <div class="nav-links" id="nav-links">
-        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Contact me <span aria-hidden="true">↗</span></a>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact" class="nav-cta">Contact <span aria-hidden="true">↗</span></a>
       </div>
     </nav>
   </header>
@@ -28,23 +29,30 @@
   <main id="main">
     <section class="hero section container" id="home">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> OPEN TO INTERNSHIP / ATTACHMENT OPPORTUNITIES</p>
-        <h1>Building useful<br><span class="gradient-text">digital solutions.</span></h1>
-        <p class="hero-lead">I'm <strong>Bradley Minyata</strong>, a Computer Science student and aspiring full-stack developer interested in web applications, mobile development and the Internet of Things.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a><a class="button button-ghost" href="#contact">Get in touch</a></div>
-        <div class="hero-meta"><span>Based in Kenya</span><span class="meta-separator">/</span><span>Computer Science</span><span class="meta-separator">/</span><span>Web · Mobile · IoT</span></div>
+        <p class="eyebrow hero-greeting">Hello, I'm</p>
+        <h1>Bradley Minyata</h1>
+        <p class="hero-title">Computer Science Student <span class="title-separator" aria-hidden="true">|</span> Full-Stack Developer</p>
+        <p class="hero-lead">I build practical digital solutions through web development, mobile applications and IoT technologies. I enjoy solving real-world problems with technology and continuously expanding my development skills.</p>
+        <p class="availability"><span class="status-dot" aria-hidden="true"></span> Open to Internship / Industrial Attachment Opportunities</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">Explore My Projects <span aria-hidden="true">↘</span></a><a class="button button-ghost" href="#contact">Get In Touch</a></div>
+        <div class="hero-meta"><span>Based in Kenya</span><span class="meta-separator" aria-hidden="true">/</span><span>Computer Science</span><span class="meta-separator" aria-hidden="true">/</span><span>Web · Mobile · IoT</span></div>
       </div>
-      <div class="hero-art" aria-label="Abstract developer illustration">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="code-card"><div class="code-top"><i></i><i></i><i></i><span>developer.js</span></div><div class="code-lines"><p><span class="code-purple">const</span> developer = {</p><p class="indent">name: <span class="code-green">'Bradley'</span>,</p><p class="indent">focus: [</p><p class="indent2"><span class="code-green">'Web'</span>, <span class="code-green">'Mobile'</span>,</p><p class="indent2"><span class="code-green">'IoT'</span>, <span class="code-green">'AI'</span></p><p class="indent">],</p><p class="indent">mindset: <span class="code-green">'Always learning'</span></p><p>};</p><p class="code-comment">// turning ideas into impact</p></div></div>
-        <div class="floating-chip chip-one"> &lt;/&gt; HTML · CSS · JS</div><div class="floating-chip chip-two">⌘ Python · Django</div><div class="hero-glow"></div>
-      </div>
-      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+      <figure class="hero-photo">
+        <div class="photo-fallback" aria-hidden="true">
+          <span class="photo-initials">BM</span>
+          <span class="photo-name">Bradley Minyata</span>
+          <span class="photo-note">Portrait photograph coming soon</span>
+        </div>
+        <!-- Replace assets/images/profile.jpg with Bradley's actual portrait photograph. -->
+        <img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Bradley Minyata" width="840" height="1050" onerror="this.hidden=true">
+        <figcaption class="visually-hidden">Portrait of Bradley Minyata</figcaption>
+      </figure>
+      <a class="scroll-cue" href="#about"><span aria-hidden="true"></span> Scroll to explore</a>
     </section>
 
     <section class="section section-muted" id="about"><div class="container about-grid">
       <div><p class="eyebrow">01 / ABOUT ME</p><h2>Curious by nature.<br><span class="muted-text">Builder by practice.</span></h2></div>
-      <div class="about-copy"><p>I'm a Computer Science student who enjoys turning real-world problems into practical software. I work across backend development and user-facing applications, and I enjoy connecting software with hardware through IoT.</p><p>My approach is hands-on: understand the problem, build in small steps, test what matters and keep improving. I'm especially interested in growing my skills in Artificial Intelligence.</p><a class="text-link" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></div>
+      <div class="about-copy"><p>I'm a Computer Science student who enjoys turning real-world problems into practical software. My main interest is full-stack development — building complete web applications with Django on the backend and clean, usable interfaces on the frontend.</p><p>Through projects such as <strong>SalamaSphere</strong> and <strong>Rongo Homes</strong>, I have been exploring mobile application development with Flutter and practical Internet of Things systems using ESP32 hardware. These projects have strengthened my interest in building technology that works reliably for people in real situations.</p><p>I am also developing an interest in Artificial Intelligence, and I am motivated by the opportunity to keep learning, collaborate with experienced teams and build practical technology solutions through internship and industrial attachment opportunities.</p><a class="text-link" href="#contact">Let's connect <span aria-hidden="true">↗</span></a></div>
     </div></section>
 
     <section class="section container" id="skills"><div class="section-heading"><div><p class="eyebrow">02 / TOOLKIT</p><h2>Technologies I work with</h2></div><p class="section-intro">A growing toolkit shaped by coursework, independent learning and practical projects.</p></div>
@@ -67,8 +75,12 @@
       <p class="project-footnote">Project descriptions reflect development-stage work. See the linked repositories and project documentation for implementation details and verification notes.</p>
     </div></section>
 
-    <section class="section container" id="contact"><div class="contact-panel"><div><p class="eyebrow">04 / LET'S TALK</p><h2>Have an opportunity<br>or an idea in mind?</h2><p class="contact-copy">I'm open to internship and attachment opportunities, collaboration and learning from experienced teams.</p></div><div class="contact-actions"><a class="button button-primary" href="mailto:minyatabradley@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="contact-detail" href="https://github.com/Bradeveloper-254" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a class="contact-detail" href="tel:+254714410509">+254 714 410 509</a></div></div></section>
+    <section class="section container" id="education"><div class="section-heading"><div><p class="eyebrow">04 / EDUCATION</p><h2>Education</h2></div><p class="section-intro">My academic background and the path that led me into software development.</p></div>
+      <article class="education-card"><h3>Computer Science</h3><p>Currently studying Computer Science, with coursework and independent project work shaping my skills in full-stack web development, mobile applications and IoT. Full academic details will be added here as this section is completed.</p></article>
+    </section>
+
+    <section class="section container" id="contact"><div class="contact-panel"><div><p class="eyebrow">05 / LET'S TALK</p><h2>Have an opportunity<br>or an idea in mind?</h2><p class="contact-copy">I'm open to internship and attachment opportunities, collaboration and learning from experienced teams.</p></div><div class="contact-actions"><a class="button button-primary" href="mailto:minyatabradley@gmail.com">Email me <span aria-hidden="true">↗</span></a><a class="contact-detail" href="https://github.com/Bradeveloper-254" target="_blank" rel="noopener noreferrer">GitHub <span>↗</span></a><a class="contact-detail" href="tel:+254714410509">+254 714 410 509</a></div></div></section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">B</span><span>Bradley<span class="accent">.</span></span></a><p>Designed & built by Bradley Minyata · <span id="year">2026</span></p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="#home" aria-label="Bradley Minyata home"><span class="brand-mark">B</span><span>BRAD<span class="accent">.</span></span></a><p>Designed & built by Bradley Minyata · <span id="year">2026</span></p><a href="#home" class="back-top">Back to top ↑</a></div></footer>
 </body>
 </html>
