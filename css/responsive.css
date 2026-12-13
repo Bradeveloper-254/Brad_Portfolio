@@ -65,6 +65,7 @@
   .project-visual { height: 230px; }
   .project-content { padding: 18px; }
   .project-content > p:not(.project-type) { min-height: 0; }
+  .evidence-thumbs { gap: 8px; }
 
   .education-card { padding: 18px; }
 

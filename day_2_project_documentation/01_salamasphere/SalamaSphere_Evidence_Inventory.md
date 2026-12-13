@@ -1,24 +1,40 @@
 # SalamaSphere — Evidence Inventory
 
-Replace each TODO with the evidence filename, capture date, test outcome and short explanation. Use synthetic/test data only.
+Actual recovered evidence files (45-file evidence set, commit `664e323`). Paths are relative to
+`day_2_project_evidence/01_salamasphere/`. Use synthetic/test data only; never commit secrets or
+real survivor records.
 
-| Evidence | Suggested file | Status |
+## Demonstrations
+
+| File | Description | Status |
 |---|---|---|
-| ESP32-S3 wearable overview | wearable/01_wearable_overview.jpg | TODO |
-| SOS activation test | wearable/02_sos_activation.mp4 | Previously passed in development |
-| INMP441 and microSD setup | wearable/03_audio_hardware.jpg | TODO |
-| WAV recording and playback | wearable/04_wav_recording.mp4 | Previously passed in development |
-| Flutter app screens | mobile_app/01_app_screenshots/ | TODO |
-| Android BLE connection | ble/01_ble_connection.mp4 | Previously passed in development |
-| SOS JSON and recording metadata | ble/02_sos_event_metadata.png | Previously passed in development |
-| Audio file transfer | ble/03_audio_transfer_test.mp4 | Retest required; earlier ACK failure observed |
-| Backend API response | backend/01_incident_api.png | TODO |
-| Evidence integrity result | backend/02_evidence_integrity.png | TODO |
-| End-to-end demonstration | demonstrations/01_end_to_end_demo.mp4 | TODO |
+| `demonstrations/Full_demo.mp4` | Full SalamaSphere demonstration | Present — linked from portfolio |
+| `ble/ble_connection&audiotransfer.mp4` | BLE connection / audio-transfer recording (URL-encode `&` as `%26`) | **Flagged:** byte-identical to `Full_demo.mp4` (same SHA-256) — owner to confirm replaces/distinct recording needed |
+
+## Wearable (`wearable/`)
+
+| File | Description | Status |
+|---|---|---|
+| `wearable/full_wiring.jpg`, `wearable/full_wiring1.jpg` | ESP32-S3 wearable wiring/overview | Present — `full_wiring.jpg` shown on portfolio |
+| `wearable/microphone_module.jpg` | INMP441 microphone module | Present — shown on portfolio |
+| `wearable/sd_module.jpg`, `wearable/resistor.jpg`, `wearable/side_board.jpg` | microSD module, resistor, board side views | Present |
+
+## Mobile application (`mobile_app/`)
+
+| File | Description | Status |
+|---|---|---|
+| `mobile_app/Homepage.jpg` | Flutter app home screen | Present — main project-card image |
+| `mobile_app/evidence.jpg` | Evidence screen | Present — shown on portfolio |
+| `mobile_app/Account_management.jpg`, `mobile_app/Admin_dashboard.jpg`, `mobile_app/Assign_case.jpg`, `mobile_app/Authority_dashboard.jpg`, `mobile_app/Authority_dashboard1.jpg`, `mobile_app/Authorityincident_dashboard.jpg`, `mobile_app/Trusted_contacts.jpg`, `mobile_app/add_contact.jpg`, `mobile_app/admin_dashboard1.jpg`, `mobile_app/admin_incidentdashboard.jpg`, `mobile_app/document_verification.jpg`, `mobile_app/incident_details.jpg`, `mobile_app/log_out.jpg`, `mobile_app/notification_list.jpg`, `mobile_app/notifications_page.jpg`, `mobile_app/profile.jpg`, `mobile_app/sms.jpg`, `mobile_app/upload_evidence.jpg` | Additional Flutter app screens | Present |
+
+## Test outcomes recorded in case study
+
+- SOS activation, microphone recording, microSD WAV save/playback, Android BLE connection, SOS JSON event and recording metadata: **previously passed in development**.
+- Flutter ↔ Django ↔ database communication: **reported successful by developer**.
+- BLE audio-file transfer: **retest required** — earlier acknowledgement failure observed (ACK issue at chunk 0). Do not claim end-to-end BLE audio transfer works until verified on current firmware + app.
+- No dedicated backend screenshots exist yet (`backend/` holds guidance only).
 
 ## Repositories
+
 - Backend and wearable: https://github.com/Bradeveloper-254/SalamaSphere
 - Flutter app: https://github.com/Bradeveloper-254/SalamaSphere_Flutter
-
-## Evidence handling
-Never commit API keys, tokens, private keys, environment files, real survivor records or unredacted personal information. Record firmware/app versions and exact test outcomes.
