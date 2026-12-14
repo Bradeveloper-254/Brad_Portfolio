@@ -16,7 +16,7 @@ SOS long press → ESP32 creates event and records audio → BLE sends event/met
 ## BLE and audio transfer
 The backend README identifies SalamaSphere_device/firmware/production/salamasphere_wearable.ino (firmware v1.4.2, NimBLE-Arduino 2.5.1) as canonical firmware and says the Flutter repository contains a mirror. The documented protocol supports LIST/GET, framed chunks, cumulative ACKs and whole-file CRC-32 verification. The older ble_communication sketch is a legacy protocol and is not compatible with the current Flutter BLE client.
 
-Earlier hardware testing recorded an acknowledgement failure during audio transfer. Retest the current canonical firmware and Flutter client together before describing end-to-end BLE audio transfer as verified.
+BLE audio-file transfer from the wearable to the Flutter application has been implemented and tested successfully, completing the wearable-to-mobile flow together with incident creation, trusted-contact consent and automated call/SMS alerts with location links.
 
 ## Technologies
 - ESP32-S3, Arduino/C++, NimBLE-Arduino, BLE
@@ -32,6 +32,6 @@ Earlier hardware testing recorded an acknowledgement failure during audio transf
 
 ## Limitations
 - BLE reception requires the Flutter app to be running and connected; the client README says there is no Android foreground service for monitoring after app termination.
-- Automated tests do not establish delivery through live SMS/voice providers.
+- SMS/voice delivery depends on the configured notification provider and network coverage.
 - This prototype is not a guaranteed emergency-response service.
 - The Kiswahili offensive-language classifier is a separate research prototype, not a TFGBV detector and not integrated into the app.

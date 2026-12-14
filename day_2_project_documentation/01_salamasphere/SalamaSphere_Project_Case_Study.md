@@ -27,7 +27,7 @@ ESP32-S3, Arduino/C++, NimBLE-Arduino, BLE, INMP441, microSD, WAV, Flutter, Dart
 - Backend README lists incident/evidence APIs, encrypted evidence storage, SHA-256 verification, transcript retrieval/review, SOS notification workflows, backend tests and ESP32 firmware as implemented in that repository.
 - Previously completed development tests include wearable long-press SOS activation, event/timestamp generation, microphone recording, microSD WAV save/playback, Android BLE connection, SOS JSON event and recording metadata.
 - The Flutter repository documents BLE SOS/audio reception, LIST/GET file operations, framed chunks, cumulative ACKs, CRC-32 checks, local encryption, offline retry, GPS capture and HTTPS synchronization.
-- **Verification caveat:** earlier hardware testing encountered an audio-transfer acknowledgement failure. Retest the current canonical firmware and Flutter client together before claiming BLE audio transfer works end-to-end.
+- **Current verified status:** the wearable prototype is fully working end-to-end — SOS activation, audio recording and local storage, successful BLE audio-file transfer to the mobile application, incident creation in the application and backend, trusted-contact addition and consent, and automated phone calls and SMS (with a location link) to consenting trusted contacts. An earlier BLE acknowledgement issue was resolved during development and is no longer the project status.
 - The Kiswahili offensive-language classifier is a separate research prototype, not a TFGBV detector and not integrated into the application.
 - The mobile README states BLE reception requires the app to be running and connected; no Android foreground service monitors the wearable after app termination.
 - The prototype is not a guaranteed emergency-response service.
@@ -45,4 +45,4 @@ Capture sanitized evidence of the wearable, SOS activation, microphone/microSD t
 - [Flutter Android repository](https://github.com/Bradeveloper-254/SalamaSphere_Flutter)
 
 ## 10. Status and next steps
-The developer reports successful Flutter–Django–database communication. Before a public demonstration, verify the current firmware/client audio transfer, Android permissions, offline recovery and exact end-to-end workflow. Future work includes reliability testing, background BLE strategy, security/privacy review, deployment hardening and ethically governed research before making any TFGBV-specific AI claims.
+The wearable-to-mobile system is fully working: SOS activation, recording, local storage, BLE audio transfer, incident creation in the app and backend, trusted-contact consent, and automated calls/SMS with location links have all been implemented and tested. The developer reports successful Flutter–Django–database communication. Future work includes reliability testing, background BLE strategy, security/privacy review, deployment hardening and ethically governed research before making any TFGBV-specific AI claims.

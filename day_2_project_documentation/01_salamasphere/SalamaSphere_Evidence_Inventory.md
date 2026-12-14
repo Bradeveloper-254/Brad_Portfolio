@@ -31,7 +31,7 @@ real survivor records.
 
 - SOS activation, microphone recording, microSD WAV save/playback, Android BLE connection, SOS JSON event and recording metadata: **previously passed in development**.
 - Flutter ↔ Django ↔ database communication: **reported successful by developer**.
-- BLE audio-file transfer: **retest required** — earlier acknowledgement failure observed (ACK issue at chunk 0). Do not claim end-to-end BLE audio transfer works until verified on current firmware + app.
+- BLE audio-file transfer: **implemented and tested successfully** — audio recorded on the wearable transfers over BLE to the mobile application, incidents are created in the app and backend, trusted contacts consent to notifications, and automated calls/SMS with location links are sent. (An earlier acknowledgement failure during development was resolved and is no longer the project status.)
 - No dedicated backend screenshots exist yet (`backend/` holds guidance only).
 
 ## Repositories

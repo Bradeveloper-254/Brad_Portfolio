@@ -218,6 +218,10 @@ h2 { font-size: clamp(34px, 4vw, 48px); letter-spacing: -1.5px; margin-bottom: 0
 .skill-icon { font-size: 22px; color: var(--mint); margin-bottom: 18px; }
 .skill-card h3 { font-size: 17px; margin-bottom: 8px; }
 .skill-card p { font-size: 13px; color: var(--muted); margin: 0; }
+.skill-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.skill-list li { display: flex; flex-direction: column; gap: 1px; font-size: 13px; }
+.skill-list strong { font-weight: 600; color: var(--text); }
+.skill-list span { font-size: 11px; color: var(--muted); }
 .skill-note, .project-footnote { font-size: 12px; color: var(--muted); margin: 20px 0 0; }
 
 /* ---------- Projects ---------- */
@@ -263,14 +267,49 @@ h2 { font-size: clamp(34px, 4vw, 48px); letter-spacing: -1.5px; margin-bottom: 0
 .project-links .text-link { margin-top: 6px; }
 .secondary-link { margin-left: 14px; }
 
-/* ---------- Education (placeholder — full content on Education day) ---------- */
+/* ---------- Education & professional learning ---------- */
+.education-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; }
 .education-card {
   padding: 24px; background: var(--bg-soft);
   border: 1px solid var(--line); border-radius: 14px;
-  max-width: 760px;
 }
 .education-card h3 { font-size: 21px; margin-bottom: 10px; }
-.education-card p { color: var(--muted); font-size: 14px; margin: 0; }
+.education-card p { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+.education-card p:last-child { margin-bottom: 0; }
+.education-institution { color: var(--blue) !important; font-weight: 600; font-size: 13px !important; margin-bottom: 10px !important; }
+.education-points { margin-bottom: 14px; }
+.placeholder-note { font-size: 12px !important; color: var(--muted); font-style: italic; }
+.inline-link { display: inline; margin-top: 0; font-size: inherit; }
+.cv-pending { font-style: italic; opacity: .75; cursor: default; }
+
+/* ---------- Project detail pages ---------- */
+.detail-hero { padding: 56px 0 40px; }
+.detail-hero h1 { font-size: clamp(36px, 5vw, 56px); }
+.detail-subtitle { font-size: clamp(16px, 2vw, 20px); font-weight: 600; margin-bottom: 8px; }
+.detail-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 20px; align-items: start; padding-bottom: 88px; }
+.detail-card {
+  padding: 24px; background: var(--bg-soft);
+  border: 1px solid var(--line); border-radius: 14px; margin-bottom: 14px;
+}
+.detail-card h2 { font-size: 22px; letter-spacing: -0.5px; margin-bottom: 14px; }
+.detail-card p { color: var(--muted); font-size: 14px; margin-bottom: 14px; }
+.detail-card p:last-child { margin-bottom: 0; }
+.detail-visual { height: auto; border-radius: 14px; }
+.detail-visual img { position: static; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.flow-list { counter-reset: flow; list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.flow-list li { counter-increment: flow; position: relative; padding-left: 44px; color: var(--muted); font-size: 14px; min-height: 30px; }
+.flow-list li::before {
+  content: counter(flow); position: absolute; left: 0; top: 0;
+  display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%;
+  background: var(--bg); border: 1px solid var(--line); color: var(--mint);
+  font: 700 12px var(--display);
+}
+.flow-list strong { color: var(--text); }
+.detail-thumbs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.detail-thumbs a { border-radius: 10px; overflow: hidden; border: 1px solid var(--line); line-height: 0; }
+.detail-thumbs img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .25s; }
+.detail-thumbs a:hover img { transform: scale(1.05); }
+.detail-nav { display: flex; flex-wrap: wrap; gap: 12px 28px; padding: 0 0 64px; }
 
 /* ---------- Contact ---------- */
 .contact-panel {

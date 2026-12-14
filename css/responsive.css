@@ -14,6 +14,8 @@
   .scroll-cue { display: none; }
   .about-grid { gap: 36px; }
   .projects-grid { gap: 14px; }
+  .skills-grid { grid-template-columns: 1fr 1fr; }
+  .detail-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 680px) {
@@ -67,7 +69,12 @@
   .project-content > p:not(.project-type) { min-height: 0; }
   .evidence-thumbs { gap: 8px; }
 
+  .education-grid { grid-template-columns: 1fr; }
   .education-card { padding: 18px; }
+  .detail-hero { padding: 40px 0 28px; }
+  .detail-grid { padding-bottom: 56px; }
+  .detail-card { padding: 18px; }
+  .detail-thumbs { grid-template-columns: repeat(2, 1fr); }
 
   .contact-panel { padding: 32px 24px; display: block; }
   .contact-actions { margin-top: 28px; }

@@ -57,8 +57,8 @@ Brad_Portfolio/
 
 ## Featured projects
 
-- **SalamaSphere:** offline-first safety and evidence-logging prototype combining a Flutter Android app, Django backend and ESP32-S3 wearable. [Backend/wearable](https://github.com/Bradeveloper-254/SalamaSphere) · [Flutter app](https://github.com/Bradeveloper-254/SalamaSphere_Flutter)
-- **Rongo Homes:** student accommodation web application for the Rongo University community. [Source repository](https://github.com/Bradeveloper-254/rongo-homes)
+- **SalamaSphere:** fully working wearable-to-mobile incident-reporting prototype — ESP32-S3 SOS wearable records audio locally, transfers it over BLE to the Flutter Android app, creates incidents in the Django backend (PostgreSQL), and sends automated calls/SMS with location links to consenting trusted contacts. [Backend/wearable](https://github.com/Bradeveloper-254/SalamaSphere) · [Flutter app](https://github.com/Bradeveloper-254/SalamaSphere_Flutter) · [Case study](projects/salamasphere.html)
+- **Rongo Homes:** student accommodation web application for the Rongo University community, with student, owner/caretaker and administrator dashboards. [Source repository](https://github.com/Bradeveloper-254/rongo-homes) · [Case study](projects/rongo-homes.html)
 
 Project case studies, architecture notes and evidence inventories are in `day_2_project_documentation/` and `day_2_project_evidence/`. Check each case study for current implementation status and items that still require verification.
 
