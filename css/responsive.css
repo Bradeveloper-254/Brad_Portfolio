@@ -25,8 +25,10 @@
 
   .nav-toggle {
     display: flex;
-    width: 44px; height: 44px;
-    border: 1px solid var(--line); border-radius: 8px;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
     background: transparent; cursor: pointer;
     flex-direction: column; justify-content: center; align-items: center; gap: 5px;
   }
@@ -34,7 +36,7 @@
   .nav-links {
     display: none;
     position: absolute; top: 68px; left: 0; right: 0;
-    background: #16233A;
+    background: var(--menu-bg);
     padding: 16px 24px 24px;
     flex-direction: column; align-items: stretch; gap: 6px;
     border-bottom: 1px solid var(--line);
@@ -46,11 +48,11 @@
 
   .hero { min-height: 0; padding-top: 56px; padding-bottom: 64px; gap: 32px; }
   .eyebrow { font-size: 10px; letter-spacing: 1.6px; }
-  h1 { font-size: clamp(42px, 12vw, 60px); letter-spacing: -1.8px; }
+  h1 { font-size: clamp(2.75rem, 12vw, 3.75rem); letter-spacing: -0.02em; }
   .hero-title { font-size: 18px; }
   .hero-lead { font-size: 15.5px; }
   .availability { font-size: 12px; padding: 8px 14px; }
-  .hero-photo { width: min(300px, 100%); }
+  .hero-photo { width: min(320px, 100%); }
   .photo-initials { width: 84px; height: 84px; font-size: 30px; }
 
   .about-grid { grid-template-columns: 1fr; gap: 28px; }
@@ -60,7 +62,8 @@
   .skills-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .skill-card { padding: 18px; min-height: 0; }
   .skill-card h3 { font-size: 15px; }
-  .skill-card p { font-size: 11.5px; }
+  .skill-list li { font-size: .9375rem; }
+  .skill-list span { font-size: .75rem; }
   .skill-icon { margin-bottom: 12px; }
 
   .projects-grid { grid-template-columns: 1fr; }
@@ -87,8 +90,11 @@
 @media (max-width: 390px) {
   .hero-actions { flex-direction: column; align-items: stretch; }
   .hero-actions .button { width: 100%; }
-  .hero-meta { gap: 8px; font-size: 10.5px; }
+  .hero-meta { gap: 8px; font-size: .75rem; }
   .skills-grid { grid-template-columns: 1fr; }
   .secondary-link { margin-left: 0; display: flex; }
   .availability { line-height: 1.5; }
+  /* Single-word detail h1 ("SalamaSphere") exceeds the container at 44px on
+     ~320px screens; scale it down only in this range. */
+  .detail-hero h1 { font-size: clamp(2.25rem, 11vw, 2.75rem); }
 }

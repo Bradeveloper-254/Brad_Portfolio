@@ -17,9 +17,7 @@
   <meta name="theme-color" content="#101827">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2369E3C0'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='700' fill='%23101827' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
   <title>Bradley Minyata | Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+        <link rel="preload" as="image" fetchpriority="high" imagesrcset="assets/images/profile-640.webp 640w, assets/images/profile-960.webp 960w, assets/images/profile-1260.webp 1260w" imagesizes="(max-width: 680px) 320px, (max-width: 900px) 340px, 420px" href="assets/images/profile-960.webp">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/responsive.css">
   <script src="js/script.js" defer></script>
@@ -54,7 +52,7 @@
           <span class="photo-note">Portrait photograph coming soon</span>
         </div>
         <!-- Replace assets/images/profile.jpg with Bradley's actual portrait photograph. -->
-        <img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Bradley Minyata" width="840" height="1050" onerror="this.hidden=true">
+        <picture><source type="image/webp" srcset="assets/images/profile-640.webp 640w, assets/images/profile-960.webp 960w, assets/images/profile-1260.webp 1260w" sizes="(max-width: 680px) 320px, (max-width: 900px) 340px, 420px"><img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Bradley Minyata" width="1260" height="1890" fetchpriority="high" decoding="async" onerror="this.hidden=true"></picture>
         <figcaption class="visually-hidden">Portrait of Bradley Minyata</figcaption>
       </figure>
       <a class="scroll-cue" href="#about"><span aria-hidden="true"></span> Scroll to explore</a>
@@ -72,6 +70,7 @@
           <li><strong>JavaScript</strong><span>Working knowledge</span></li>
           <li><strong>C</strong><span>Working knowledge</span></li>
           <li><strong>C++</strong><span>Working knowledge</span></li>
+          <li><strong>Java</strong><span>Working knowledge</span></li>
         </ul></article>
         <article class="skill-card"><div class="skill-icon">▣</div><h3>Backend Development</h3><ul class="skill-list">
           <li><strong>Django</strong><span>Working knowledge</span></li>
@@ -100,6 +99,8 @@
           <li><strong>Arduino IDE</strong><span>Practical experience</span></li>
           <li><strong>Git</strong><span>Practical experience</span></li>
           <li><strong>GitHub</strong><span>Practical experience</span></li>
+          <li><strong>Visual Studio</strong><span>Practical experience</span></li>
+          <li><strong>Android Studio</strong><span>Practical experience</span></li>
         </ul></article>
         <article class="skill-card"><div class="skill-icon">✳</div><h3>Other Relevant Competencies</h3><ul class="skill-list">
           <li><strong>REST API integration</strong><span>Practical experience</span></li>
@@ -111,14 +112,14 @@
           <li><strong>Artificial Intelligence / ML</strong><span>Currently developing</span></li>
         </ul></article>
       </div>
-      <p class="skill-note">Labels reflect actual project experience rather than expertise: “Working knowledge” comes from coursework and project use, “Practical experience” from building and testing complete systems in the projects below, and AI/ML is an area I am still developing. No percentages or skill bars are used.</p>
+      <p class="skill-note">Labels reflect actual project experience rather than expertise: “Working knowledge” comes from coursework and project use, “Practical experience” from building and testing complete systems in the projects below, and AI/ML is an area I am still developing.</p>
     </section>
 
     <section class="section section-muted" id="projects"><div class="container"><div class="section-heading"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with a purpose</h2></div><p class="section-intro">A selection of systems I've designed and developed as hands-on learning projects.</p></div>
       <div class="projects-grid">
         <article class="project-card project-featured">
           <div class="project-visual">
-            <img class="project-img" src="day_2_project_evidence/01_salamasphere/mobile_app/Homepage.jpg" alt="SalamaSphere Flutter mobile application home screen" width="1080" height="720" loading="lazy" decoding="async">
+            <picture><source type="image/webp" srcset="day_2_project_evidence/01_salamaSphere/mobile_app/Homepage-480.webp 480w, day_2_project_evidence/01_salamaSphere/mobile_app/Homepage-720.webp 720w" sizes="(max-width: 900px) 92vw, 550px"><img class="project-img" src="day_2_project_evidence/01_salamaSphere/mobile_app/Homepage.jpg" alt="SalamaSphere Flutter mobile application home screen" width="720" height="1600" loading="lazy" decoding="async"></picture>
             <span class="visual-label">MOBILE + IoT · ESP32-S3 WEARABLE</span>
           </div>
           <div class="project-content">
@@ -137,16 +138,16 @@
             <p class="project-limit">AI note: the AI text-classification component is a separate research prototype and is not yet integrated into the application. SalamaSphere is a working prototype and is not a guaranteed emergency-response service.</p>
             <div class="tag-list"><span>Flutter</span><span>Dart</span><span>Django</span><span>Django REST Framework</span><span>PostgreSQL</span><span>ESP32-S3</span><span>BLE</span><span>INMP441</span><span>microSD</span><span>SHA-256</span><span>SMS &amp; Voice Calls</span></div>
             <div class="evidence-thumbs" aria-label="SalamaSphere evidence photographs and screenshots">
-              <a href="day_2_project_evidence/01_salamasphere/wearable/full_wiring.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photograph of the SalamaSphere wearable wiring"><img src="day_2_project_evidence/01_salamasphere/wearable/full_wiring.jpg" alt="ESP32-S3 wearable device wiring photograph" width="360" height="360" loading="lazy" decoding="async"></a>
-              <a href="day_2_project_evidence/01_salamasphere/wearable/microphone_module.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photograph of the INMP441 microphone module"><img src="day_2_project_evidence/01_salamasphere/wearable/microphone_module.jpg" alt="INMP441 microphone module used by the wearable" width="360" height="360" loading="lazy" decoding="async"></a>
-              <a href="day_2_project_evidence/01_salamasphere/mobile_app/evidence.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size SalamaSphere evidence screen screenshot"><img src="day_2_project_evidence/01_salamasphere/mobile_app/evidence.jpg" alt="SalamaSphere mobile application evidence screen" width="360" height="360" loading="lazy" decoding="async"></a>
+              <a href="day_2_project_evidence/01_salamaSphere/wearable/full_wiring.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photograph of the SalamaSphere wearable wiring"><picture><source type="image/webp" srcset="day_2_project_evidence/01_salamaSphere/wearable/full_wiring-480.webp 480w"><img src="day_2_project_evidence/01_salamaSphere/wearable/full_wiring.jpg" alt="ESP32-S3 wearable device wiring photograph" width="480" height="270" loading="lazy" decoding="async"></picture></a>
+              <a href="day_2_project_evidence/01_salamaSphere/wearable/microphone_module.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size photograph of the INMP441 microphone module"><picture><source type="image/webp" srcset="day_2_project_evidence/01_salamaSphere/wearable/microphone_module-480.webp 480w"><img src="day_2_project_evidence/01_salamaSphere/wearable/microphone_module.jpg" alt="INMP441 microphone module used by the wearable" width="480" height="853" loading="lazy" decoding="async"></picture></a>
+              <a href="day_2_project_evidence/01_salamaSphere/mobile_app/evidence.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size SalamaSphere evidence screen screenshot"><picture><source type="image/webp" srcset="day_2_project_evidence/01_salamaSphere/mobile_app/evidence-480.webp 480w"><img src="day_2_project_evidence/01_salamaSphere/mobile_app/evidence.jpg" alt="SalamaSphere mobile application evidence screen" width="480" height="1067" loading="lazy" decoding="async"></picture></a>
             </div>
             <div class="project-links">
               <a class="text-link" href="projects/salamasphere.html">Read the SalamaSphere case study <span aria-hidden="true">↗</span></a>
             </div>
             <div class="project-links">
-              <a class="text-link" href="day_2_project_evidence/01_salamasphere/demonstrations/Full_demo.mp4">Watch the full demonstration (MP4) <span aria-hidden="true">↗</span></a>
-              <a class="text-link secondary-link" href="day_2_project_evidence/01_salamasphere/ble/ble_connection%26audiotransfer.mp4">Watch the BLE demonstration (MP4) <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="day_2_project_evidence/01_salamaSphere/demonstrations/Full_demo.mp4">Watch the full demonstration (MP4) <span aria-hidden="true">↗</span></a>
+              <a class="text-link secondary-link" href="day_2_project_evidence/01_salamaSphere/ble/ble_connection%26audiotransfer.mp4">Watch the BLE demonstration (MP4) <span aria-hidden="true">↗</span></a>
             </div>
             <div class="project-links">
               <a class="text-link" href="https://github.com/Bradeveloper-254/SalamaSphere" target="_blank" rel="noopener noreferrer">Backend &amp; wearable repository <span aria-hidden="true">↗</span></a>
@@ -157,7 +158,7 @@
 
         <article class="project-card">
           <div class="project-visual">
-            <img class="project-img" src="day_2_project_evidence/02_rongo_homes/screenshots/Homepage.jpg" alt="Rongo Homes student accommodation homepage" width="1080" height="720" loading="lazy" decoding="async">
+            <picture><source type="image/webp" srcset="day_2_project_evidence/02_rongo_homes/screenshots/Homepage-480.webp 480w, day_2_project_evidence/02_rongo_homes/screenshots/Homepage-720.webp 720w" sizes="(max-width: 900px) 92vw, 550px"><img class="project-img" src="day_2_project_evidence/02_rongo_homes/screenshots/Homepage.jpg" alt="Rongo Homes student accommodation homepage" width="720" height="1600" loading="lazy" decoding="async"></picture>
             <span class="visual-label">WEB APPLICATION</span>
           </div>
           <div class="project-content">
@@ -174,9 +175,9 @@
             </ul>
             <div class="tag-list"><span>Python</span><span>Django</span><span>MongoDB</span><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
             <div class="evidence-thumbs" aria-label="Rongo Homes evidence screenshots">
-              <a href="day_2_project_evidence/02_rongo_homes/screenshots/property_listing1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size property listing screenshot"><img src="day_2_project_evidence/02_rongo_homes/screenshots/property_listing1.jpg" alt="Rongo Homes property listing screenshot" width="360" height="360" loading="lazy" decoding="async"></a>
-              <a href="day_2_project_evidence/02_rongo_homes/interfaces/student_dashboard1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size student dashboard screenshot"><img src="day_2_project_evidence/02_rongo_homes/interfaces/student_dashboard1.jpg" alt="Rongo Homes student dashboard screenshot" width="360" height="360" loading="lazy" decoding="async"></a>
-              <a href="day_2_project_evidence/02_rongo_homes/interfaces/owner_dashboard1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size owner dashboard screenshot"><img src="day_2_project_evidence/02_rongo_homes/interfaces/owner_dashboard1.jpg" alt="Rongo Homes owner dashboard screenshot" width="360" height="360" loading="lazy" decoding="async"></a>
+              <a href="day_2_project_evidence/02_rongo_homes/screenshots/property_listing1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size property listing screenshot"><picture><source type="image/webp" srcset="day_2_project_evidence/02_rongo_homes/screenshots/property_listing1-480.webp 480w"><img src="day_2_project_evidence/02_rongo_homes/screenshots/property_listing1.jpg" alt="Rongo Homes property listing screenshot" width="480" height="1067" loading="lazy" decoding="async"></picture></a>
+              <a href="day_2_project_evidence/02_rongo_homes/interfaces/student_dashboard1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size student dashboard screenshot"><picture><source type="image/webp" srcset="day_2_project_evidence/02_rongo_homes/interfaces/student_dashboard1-480.webp 480w"><img src="day_2_project_evidence/02_rongo_homes/interfaces/student_dashboard1.jpg" alt="Rongo Homes student dashboard screenshot" width="480" height="1067" loading="lazy" decoding="async"></picture></a>
+              <a href="day_2_project_evidence/02_rongo_homes/interfaces/owner_dashboard1.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size owner dashboard screenshot"><picture><source type="image/webp" srcset="day_2_project_evidence/02_rongo_homes/interfaces/owner_dashboard1-480.webp 480w"><img src="day_2_project_evidence/02_rongo_homes/interfaces/owner_dashboard1.jpg" alt="Rongo Homes owner dashboard screenshot" width="480" height="1067" loading="lazy" decoding="async"></picture></a>
             </div>
             <div class="project-links">
               <a class="text-link" href="projects/rongo-homes.html">Read the Rongo Homes case study <span aria-hidden="true">↗</span></a>
@@ -190,7 +191,7 @@
             </div>
           </div>
         </article>
-      </div><p class="project-footnote">Screenshots and videos are real project evidence stored in <code>day_2_project_evidence/</code>. SalamaSphere is a fully working wearable-to-mobile prototype — SOS activation, on-device audio recording and storage, successful BLE audio transfer, incident creation, trusted-contact consent and automated calls/SMS with location links have all been implemented and tested. See the linked repositories and case-study pages for verification notes.</p>
+      </div><p class="project-footnote">Screenshots and videos are real project evidence. SalamaSphere is a fully working wearable-to-mobile prototype — SOS activation, on-device audio recording and storage, successful BLE audio transfer, incident creation, trusted-contact consent and automated calls/SMS with location links have all been implemented and tested. See the linked repositories and case-study pages for verification notes.</p>
     </div></section>
 
     <section class="section container" id="education"><div class="section-heading"><div><p class="eyebrow">04 / EDUCATION</p><h2>Education &amp; learning</h2></div><p class="section-intro">My academic background, and how I continue developing beyond the classroom.</p></div>
@@ -200,11 +201,11 @@
           <p class="education-institution">Rongo University</p>
           <p>Currently studying Computer Science at Rongo University. My academic work and independent projects shape my skills in full-stack web development, mobile applications and IoT.</p>
           <ul class="feature-list education-points">
-            <li><strong>Relevant coursework:</strong> <span class="placeholder-note">to be confirmed — course names to be added</span></li>
+            <li><strong>Relevant coursework:</strong>  Object-Oriented Programming, Database Management Systems, Embedded Systems & IoT, Web & Mobile Application Development, and Artificial Intelligence</li>
             <li><strong>Academic projects:</strong> <a class="text-link inline-link" href="#projects">SalamaSphere</a> and <a class="text-link inline-link" href="#projects">Rongo Homes</a>, developed as hands-on projects alongside my studies</li>
             <li><strong>Relevant experience:</strong> independent full-stack, mobile and embedded-systems development through those projects — see <a class="text-link inline-link" href="#skills">Skills</a> and <a class="text-link inline-link" href="#projects">Projects</a></li>
           </ul>
-          <p class="placeholder-note">Placeholder: graduation dates, grades and specific course names are not shown because they are not yet confirmed in my portfolio documents.</p>
+
         </article>
         <article class="education-card">
           <h3>Professional Learning &amp; Certifications</h3>
