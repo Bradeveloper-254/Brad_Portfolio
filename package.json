@@ -1,0 +1,21 @@
+{
+  "name": "brad_portfolio",
+  "version": "1.0.0",
+  "description": "A responsive personal portfolio website and supporting project documentation for **Bradley Minyata**, a Computer Science student interested in full-stack development, mobile applications and IoT, with a growing interest in Artificial Intelligence.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bradeveloper-254/Brad_Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Bradeveloper-254/Brad_Portfolio/issues"
+  },
+  "homepage": "https://github.com/Bradeveloper-254/Brad_Portfolio#readme"
+}

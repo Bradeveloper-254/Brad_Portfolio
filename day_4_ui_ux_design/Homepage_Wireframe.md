@@ -71,7 +71,7 @@ Clean academic layout slot between Projects and Contact (preserves approved orde
 
 ## 8. Contact (`#contact`) — *scaffold preserved*
 
-Panel: heading, availability copy, `Email me` primary button (`mailto:minyatabradley@gmail.com`), GitHub link, phone `+254 714 410 509`.
+Panel: heading, availability copy, `Email me` primary button (`mailto:minyatabradley@gmail.com`), GitHub link, phone/whatsapp `+254 714 410 509`.
 
 ## 9. Footer
 

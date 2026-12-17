@@ -1,0 +1,27 @@
+# Render Blueprint for Brad Portfolio (static site).
+# NOTE: this file only takes effect if the service is connected as a
+# Render Blueprint (or the same headers are set in the dashboard).
+# Without it, Render serves "cache-control: public, max-age=0, s-maxage=300",
+# forcing every browser to revalidate every asset on every visit.
+services:
+  - type: web
+    name: brad-portfolio
+    env: static
+    buildCommand: "true"
+    staticPublishPath: ./
+    headers:
+      # Stylesheets/scripts: revalidate daily, serve stale while revalidating
+      - path: /css/*
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=604800
+      - path: /js/*
+        name: Cache-Control
+        value: public, max-age=86400, stale-while-revalidate=604800
+      # Site assets (profile photo derivatives): 7 days + stale-while-revalidate
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=604800, stale-while-revalidate=2592000
+      # Project evidence (screenshots/videos): content never changes in place
+      - path: /day_2_project_evidence/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
